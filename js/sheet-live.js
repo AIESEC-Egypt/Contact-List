@@ -8,6 +8,11 @@
         { id: 'mc-2526', gid: '1547061093', kind: 'mc', cols: 11 },
         { id: 'mc-2627', gid: '817509336', kind: 'mc', cols: 12 },
         { id: 'lc-lcp2728', gid: '480852717', kind: 'lc', cols: 12 },
+        { id: 'lc-ogv2728', gid: '1410162920', kind: 'lc', cols: 12 },
+        { id: 'lc-igv2728', gid: '1545306586', kind: 'lc', cols: 12 },
+        { id: 'lc-ogt2728', gid: '414309712', kind: 'lc', cols: 12 },
+        { id: 'lc-igt2728', gid: '1001476473', kind: 'lc', cols: 12 },
+        { id: 'lc-bd2728', gid: '2029901044', kind: 'lc', cols: 12 },
         { id: 'lc-lcp', gid: '817120236', kind: 'lc', cols: 12 },
         { id: 'lc-tm', gid: '1737203365', kind: 'lc', cols: 12 },
         { id: 'lc-ogv', gid: '2077362824', kind: 'lc', cols: 12 },
@@ -171,7 +176,7 @@
 
     function fetchGviz(gid) {
         var url = 'https://docs.google.com/spreadsheets/d/' + SHEET_ID +
-            '/gviz/tq?tqx=out:json&gid=' + gid + '&t=' + Date.now();
+            '/gviz/tq?tqx=out:json&headers=2&gid=' + gid + '&t=' + Date.now();
         return fetch(url, { cache: 'no-store' }).then(function (res) {
             if (!res.ok) throw new Error('Sheet HTTP ' + res.status);
             return res.text();

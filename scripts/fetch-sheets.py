@@ -16,6 +16,11 @@ GIDS = [
     "1547061093",
     "817509336",
     "480852717",
+    "1410162920",
+    "1545306586",
+    "414309712",
+    "1001476473",
+    "2029901044",
     "817120236",
     "1737203365",
     "2077362824",
@@ -32,7 +37,7 @@ GIDS = [
 
 def fetch_gviz(gid):
     url = (
-        "https://docs.google.com/spreadsheets/d/%s/gviz/tq?tqx=out:json&gid=%s"
+        "https://docs.google.com/spreadsheets/d/%s/gviz/tq?tqx=out:json&headers=2&gid=%s"
         % (SHEET_ID, gid)
     )
     req = Request(url, headers={"User-Agent": "AIESEC-Egypt-contact-list/1.0"})
