@@ -204,7 +204,9 @@
     }
 
     function load() {
-        var jobs = SECTIONS.map(loadSection);
+        var jobs = SECTIONS.filter(function (section) {
+            return document.getElementById(section.id + '-body');
+        }).map(loadSection);
         Promise.all(jobs).then(finish).catch(finish);
         setTimeout(function () {
             finish();

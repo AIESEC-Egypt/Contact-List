@@ -13,6 +13,7 @@ Static site for MC and LC contacts by term.
 ├── assets/                 # Logo and favicon
 ├── js/contact-list.js
 └── contact-list/
+    ├── 27-28.html          # 2027-2028 term
     ├── 26-27.html          # 2026-2027 term
     ├── 25-26.html          # 2025-2026 term
     └── 24-25.html          # 2024-2025 term
