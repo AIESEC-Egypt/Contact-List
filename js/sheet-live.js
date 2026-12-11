@@ -7,6 +7,7 @@
     var SECTIONS = [
         { id: 'mc-2526', gid: '1547061093', kind: 'mc', cols: 11 },
         { id: 'mc-2627', gid: '817509336', kind: 'mc', cols: 12 },
+        { id: 'lc-lcp2728', gid: '480852717', kind: 'lc', cols: 12 },
         { id: 'lc-lcp', gid: '817120236', kind: 'lc', cols: 12 },
         { id: 'lc-tm', gid: '1737203365', kind: 'lc', cols: 12 },
         { id: 'lc-ogv', gid: '2077362824', kind: 'lc', cols: 12 },
